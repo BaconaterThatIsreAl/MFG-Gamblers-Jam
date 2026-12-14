@@ -1,0 +1,4 @@
+repository "MFG Gamblers Jam/MFG Gamblers Jam@16768043087229@cloud"
+  path "/"
+    br "/main"
+    co "/main"

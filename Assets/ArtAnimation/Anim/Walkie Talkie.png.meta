@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: cfdcb4842d126b74fb52e67d1a98021c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4071030006771534203
+    second: Walkie Talkie_0
+  - first:
+      213: -4829429693477293211
+    second: Walkie Talkie_1
+  - first:
+      213: -7326674518749065103
+    second: Walkie Talkie_2
+  - first:
+      213: 1799867047641246423
+    second: Walkie Talkie_3
+  - first:
+      213: -7960732227546182897
+    second: Walkie Talkie_4
+  - first:
+      213: -866236292837735987
+    second: Walkie Talkie_5
+  - first:
+      213: -3602142950736645090
+    second: Walkie Talkie_6
+  - first:
+      213: -8103423998059170435
+    second: Walkie Talkie_7
+  - first:
+      213: -7169939326217651525
+    second: Walkie Talkie_8
+  - first:
+      213: 9217738309794033424
+    second: Walkie Talkie_9
+  - first:
+      213: 4612410785167539759
+    second: Walkie Talkie_10
+  - first:
+      213: -3524609682172289541
+    second: Walkie Talkie_11
+  - first:
+      213: 7099132149161121847
+    second: Walkie Talkie_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Walkie Talkie_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 724
+        width: 81
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79c29fc8343f7830800000000000000
+      internalID: 4071030006771534203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_1
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 807
+        width: 81
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563ff8cf74b6afcb0800000000000000
+      internalID: -4829429693477293211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_2
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 904
+        width: 74
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1705e05f75c625a90800000000000000
+      internalID: -7326674518749065103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_3
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 897
+        width: 85
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da66913b896af810800000000000000
+      internalID: 1799867047641246423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_4
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 889
+        width: 136
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b0b11873cc58190800000000000000
+      internalID: -7960732227546182897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_5
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 876
+        width: 81
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc10bd16ea28af3f0800000000000000
+      internalID: -866236292837735987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_6
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 817
+        width: 78
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e143a2f321e920ec0800000000000000
+      internalID: -3602142950736645090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 724
+        width: 81
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75be4bbecada8f80800000000000000
+      internalID: -8103423998059170435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_8
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 154
+        width: 81
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba71b7bb224f7c90800000000000000
+      internalID: -7169939326217651525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_9
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 118
+        width: 79
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f68c3b72cfbef70800000000000000
+      internalID: 9217738309794033424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_10
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 130
+        width: 81
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e7718eb23920040800000000000000
+      internalID: 4612410785167539759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_11
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 111
+        width: 81
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdd7321b22161fc0800000000000000
+      internalID: -3524609682172289541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walkie Talkie_12
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 120
+        width: 81
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738dd4ca31f258260800000000000000
+      internalID: 7099132149161121847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Walkie Talkie_0: 4071030006771534203
+      Walkie Talkie_1: -4829429693477293211
+      Walkie Talkie_10: 4612410785167539759
+      Walkie Talkie_11: -3524609682172289541
+      Walkie Talkie_12: 7099132149161121847
+      Walkie Talkie_2: -7326674518749065103
+      Walkie Talkie_3: 1799867047641246423
+      Walkie Talkie_4: -7960732227546182897
+      Walkie Talkie_5: -866236292837735987
+      Walkie Talkie_6: -3602142950736645090
+      Walkie Talkie_7: -8103423998059170435
+      Walkie Talkie_8: -7169939326217651525
+      Walkie Talkie_9: 9217738309794033424
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
